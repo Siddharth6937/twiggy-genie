@@ -69,3 +69,4 @@ Deploy frontend to Vercel and backend/MCP as Python services on Render. Set `VIT
 3. Deploy and test both public URLs in an incognito browser.
 4. Create a public GitHub repository and push the project.
 5. Add actual deployed URLs and measured evaluation results to this README.
+
