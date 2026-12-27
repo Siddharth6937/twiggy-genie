@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "name": "North Indian Kitchen 001",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "rating": 4.5,
+    "is_open": false
+  },
+  {
+    "id": 2,
+    "name": "South Indian Kitchen 002",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 3,
+    "name": "Chinese Kitchen 003",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 4,
+    "name": "Italian Kitchen 004",
+    "cuisine": "Italian",
+    "city": "Pune",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 5,
+    "name": "Mexican Kitchen 005",
+    "cuisine": "Mexican",
+    "city": "Hyderabad",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 6,
+    "name": "Thai Kitchen 006",
+    "cuisine": "Thai",
+    "city": "Kolkata",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 7,
+    "name": "Punjabi Kitchen 007",
+    "cuisine": "Punjabi",
+    "city": "Chennai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 8,
+    "name": "Mughlai Kitchen 008",
+    "cuisine": "Mughlai",
+    "city": "Ranchi",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 9,
+    "name": "Bengali Kitchen 009",
+    "cuisine": "Bengali",
+    "city": "Bengaluru",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 10,
+    "name": "Street Food Kitchen 010",
+    "cuisine": "Street Food",
+    "city": "Mumbai",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 11,
+    "name": "North Indian Kitchen 011",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 12,
+    "name": "South Indian Kitchen 012",
+    "cuisine": "South Indian",
+    "city": "Pune",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 13,
+    "name": "Chinese Kitchen 013",
+    "cuisine": "Chinese",
+    "city": "Hyderabad",
+    "rating": 4.2,
+    "is_open": true
+  },
+  {
+    "id": 14,
+    "name": "Italian Kitchen 014",
+    "cuisine": "Italian",
+    "city": "Kolkata",
+    "rating": 4.3,
+    "is_open": false
+  },
+  {
+    "id": 15,
+    "name": "Mexican Kitchen 015",
+    "cuisine": "Mexican",
+    "city": "Chennai",
+    "rating": 3.5,
+    "is_open": true
+  },
+  {
+    "id": 16,
+    "name": "Thai Kitchen 016",
+    "cuisine": "Thai",
+    "city": "Ranchi",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 17,
+    "name": "Punjabi Kitchen 017",
+    "cuisine": "Punjabi",
+    "city": "Bengaluru",
+    "rating": 4.2,
+    "is_open": true
+  },
+  {
+    "id": 18,
+    "name": "Mughlai Kitchen 018",
+    "cuisine": "Mughlai",
+    "city": "Mumbai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 19,
+    "name": "Bengali Kitchen 019",
+    "cuisine": "Bengali",
+    "city": "Delhi",
+    "rating": 4.0,
+    "is_open": true
+  },
+  {
+    "id": 20,
+    "name": "Street Food Kitchen 020",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 21,
+    "name": "North Indian Kitchen 021",
+    "cuisine": "North Indian",
+    "city": "Hyderabad",
+    "rating": 4.8,
+    "is_open": true
+  },
+  {
+    "id": 22,
+    "name": "South Indian Kitchen 022",
+    "cuisine": "South Indian",
+    "city": "Kolkata",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 23,
+    "name": "Chinese Kitchen 023",
+    "cuisine": "Chinese",
+    "city": "Chennai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 24,
+    "name": "Italian Kitchen 024",
+    "cuisine": "Italian",
+    "city": "Ranchi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 25,
+    "name": "Mexican Kitchen 025",
+    "cuisine": "Mexican",
+    "city": "Bengaluru",
+    "rating": 3.7,
+    "is_open": true
+  },
+  {
+    "id": 26,
+    "name": "Thai Kitchen 026",
+    "cuisine": "Thai",
+    "city": "Mumbai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 27,
+    "name": "Punjabi Kitchen 027",
+    "cuisine": "Punjabi",
+    "city": "Delhi",
+    "rating": 4.0,
+    "is_open": false
+  },
+  {
+    "id": 28,
+    "name": "Mughlai Kitchen 028",
+    "cuisine": "Mughlai",
+    "city": "Pune",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 29,
+    "name": "Bengali Kitchen 029",
+    "cuisine": "Bengali",
+    "city": "Hyderabad",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 30,
+    "name": "Street Food Kitchen 030",
+    "cuisine": "Street Food",
+    "city": "Kolkata",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 31,
+    "name": "North Indian Kitchen 031",
+    "cuisine": "North Indian",
+    "city": "Chennai",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 32,
+    "name": "South Indian Kitchen 032",
+    "cuisine": "South Indian",
+    "city": "Ranchi",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 33,
+    "name": "Chinese Kitchen 033",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 34,
+    "name": "Italian Kitchen 034",
+    "cuisine": "Italian",
+    "city": "Mumbai",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 35,
+    "name": "Mexican Kitchen 035",
+    "cuisine": "Mexican",
+    "city": "Delhi",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 36,
+    "name": "Thai Kitchen 036",
+    "cuisine": "Thai",
+    "city": "Pune",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 37,
+    "name": "Punjabi Kitchen 037",
+    "cuisine": "Punjabi",
+    "city": "Hyderabad",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 38,
+    "name": "Mughlai Kitchen 038",
+    "cuisine": "Mughlai",
+    "city": "Kolkata",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 39,
+    "name": "Bengali Kitchen 039",
+    "cuisine": "Bengali",
+    "city": "Chennai",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 40,
+    "name": "Street Food Kitchen 040",
+    "cuisine": "Street Food",
+    "city": "Ranchi",
+    "rating": 4.9,
+    "is_open": false
+  },
+  {
+    "id": 41,
+    "name": "North Indian Kitchen 041",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 42,
+    "name": "South Indian Kitchen 042",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 43,
+    "name": "Chinese Kitchen 043",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 44,
+    "name": "Italian Kitchen 044",
+    "cuisine": "Italian",
+    "city": "Pune",
+    "rating": 3.7,
+    "is_open": true
+  },
+  {
+    "id": 45,
+    "name": "Mexican Kitchen 045",
+    "cuisine": "Mexican",
+    "city": "Hyderabad",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 46,
+    "name": "Thai Kitchen 046",
+    "cuisine": "Thai",
+    "city": "Kolkata",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 47,
+    "name": "Punjabi Kitchen 047",
+    "cuisine": "Punjabi",
+    "city": "Chennai",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 48,
+    "name": "Mughlai Kitchen 048",
+    "cuisine": "Mughlai",
+    "city": "Ranchi",
+    "rating": 4.2,
+    "is_open": true
+  },
+  {
+    "id": 49,
+    "name": "Bengali Kitchen 049",
+    "cuisine": "Bengali",
+    "city": "Bengaluru",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 50,
+    "name": "Street Food Kitchen 050",
+    "cuisine": "Street Food",
+    "city": "Mumbai",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 51,
+    "name": "North Indian Kitchen 051",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 52,
+    "name": "South Indian Kitchen 052",
+    "cuisine": "South Indian",
+    "city": "Pune",
+    "rating": 3.5,
+    "is_open": true
+  },
+  {
+    "id": 53,
+    "name": "Chinese Kitchen 053",
+    "cuisine": "Chinese",
+    "city": "Hyderabad",
+    "rating": 4.9,
+    "is_open": false
+  },
+  {
+    "id": 54,
+    "name": "Italian Kitchen 054",
+    "cuisine": "Italian",
+    "city": "Kolkata",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 55,
+    "name": "Mexican Kitchen 055",
+    "cuisine": "Mexican",
+    "city": "Chennai",
+    "rating": 3.7,
+    "is_open": true
+  },
+  {
+    "id": 56,
+    "name": "Thai Kitchen 056",
+    "cuisine": "Thai",
+    "city": "Ranchi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 57,
+    "name": "Punjabi Kitchen 057",
+    "cuisine": "Punjabi",
+    "city": "Bengaluru",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 58,
+    "name": "Mughlai Kitchen 058",
+    "cuisine": "Mughlai",
+    "city": "Mumbai",
+    "rating": 4.3,
+    "is_open": true
+  },
+  {
+    "id": 59,
+    "name": "Bengali Kitchen 059",
+    "cuisine": "Bengali",
+    "city": "Delhi",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 60,
+    "name": "Street Food Kitchen 060",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 61,
+    "name": "North Indian Kitchen 061",
+    "cuisine": "North Indian",
+    "city": "Hyderabad",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 62,
+    "name": "South Indian Kitchen 062",
+    "cuisine": "South Indian",
+    "city": "Kolkata",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 63,
+    "name": "Chinese Kitchen 063",
+    "cuisine": "Chinese",
+    "city": "Chennai",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 64,
+    "name": "Italian Kitchen 064",
+    "cuisine": "Italian",
+    "city": "Ranchi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 65,
+    "name": "Mexican Kitchen 065",
+    "cuisine": "Mexican",
+    "city": "Bengaluru",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 66,
+    "name": "Thai Kitchen 066",
+    "cuisine": "Thai",
+    "city": "Mumbai",
+    "rating": 4.3,
+    "is_open": false
+  },
+  {
+    "id": 67,
+    "name": "Punjabi Kitchen 067",
+    "cuisine": "Punjabi",
+    "city": "Delhi",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 68,
+    "name": "Mughlai Kitchen 068",
+    "cuisine": "Mughlai",
+    "city": "Pune",
+    "rating": 3.5,
+    "is_open": true
+  },
+  {
+    "id": 69,
+    "name": "Bengali Kitchen 069",
+    "cuisine": "Bengali",
+    "city": "Hyderabad",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 70,
+    "name": "Street Food Kitchen 070",
+    "cuisine": "Street Food",
+    "city": "Kolkata",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 71,
+    "name": "North Indian Kitchen 071",
+    "cuisine": "North Indian",
+    "city": "Chennai",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 72,
+    "name": "South Indian Kitchen 072",
+    "cuisine": "South Indian",
+    "city": "Ranchi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 73,
+    "name": "Chinese Kitchen 073",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "rating": 3.5,
+    "is_open": true
+  },
+  {
+    "id": 74,
+    "name": "Italian Kitchen 074",
+    "cuisine": "Italian",
+    "city": "Mumbai",
+    "rating": 4.0,
+    "is_open": true
+  },
+  {
+    "id": 75,
+    "name": "Mexican Kitchen 075",
+    "cuisine": "Mexican",
+    "city": "Delhi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 76,
+    "name": "Thai Kitchen 076",
+    "cuisine": "Thai",
+    "city": "Pune",
+    "rating": 4.3,
+    "is_open": true
+  },
+  {
+    "id": 77,
+    "name": "Punjabi Kitchen 077",
+    "cuisine": "Punjabi",
+    "city": "Hyderabad",
+    "rating": 4.7,
+    "is_open": true
+  },
+  {
+    "id": 78,
+    "name": "Mughlai Kitchen 078",
+    "cuisine": "Mughlai",
+    "city": "Kolkata",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 79,
+    "name": "Bengali Kitchen 079",
+    "cuisine": "Bengali",
+    "city": "Chennai",
+    "rating": 4.9,
+    "is_open": false
+  },
+  {
+    "id": 80,
+    "name": "Street Food Kitchen 080",
+    "cuisine": "Street Food",
+    "city": "Ranchi",
+    "rating": 4.0,
+    "is_open": true
+  },
+  {
+    "id": 81,
+    "name": "North Indian Kitchen 081",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "rating": 4.2,
+    "is_open": true
+  },
+  {
+    "id": 82,
+    "name": "South Indian Kitchen 082",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "rating": 4.0,
+    "is_open": true
+  },
+  {
+    "id": 83,
+    "name": "Chinese Kitchen 083",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 84,
+    "name": "Italian Kitchen 084",
+    "cuisine": "Italian",
+    "city": "Pune",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 85,
+    "name": "Mexican Kitchen 085",
+    "cuisine": "Mexican",
+    "city": "Hyderabad",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 86,
+    "name": "Thai Kitchen 086",
+    "cuisine": "Thai",
+    "city": "Kolkata",
+    "rating": 4.8,
+    "is_open": true
+  },
+  {
+    "id": 87,
+    "name": "Punjabi Kitchen 087",
+    "cuisine": "Punjabi",
+    "city": "Chennai",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 88,
+    "name": "Mughlai Kitchen 088",
+    "cuisine": "Mughlai",
+    "city": "Ranchi",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 89,
+    "name": "Bengali Kitchen 089",
+    "cuisine": "Bengali",
+    "city": "Bengaluru",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 90,
+    "name": "Street Food Kitchen 090",
+    "cuisine": "Street Food",
+    "city": "Mumbai",
+    "rating": 3.5,
+    "is_open": true
+  },
+  {
+    "id": 91,
+    "name": "North Indian Kitchen 091",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 92,
+    "name": "South Indian Kitchen 092",
+    "cuisine": "South Indian",
+    "city": "Pune",
+    "rating": 4.0,
+    "is_open": false
+  },
+  {
+    "id": 93,
+    "name": "Chinese Kitchen 093",
+    "cuisine": "Chinese",
+    "city": "Hyderabad",
+    "rating": 4.8,
+    "is_open": true
+  },
+  {
+    "id": 94,
+    "name": "Italian Kitchen 094",
+    "cuisine": "Italian",
+    "city": "Kolkata",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 95,
+    "name": "Mexican Kitchen 095",
+    "cuisine": "Mexican",
+    "city": "Chennai",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 96,
+    "name": "Thai Kitchen 096",
+    "cuisine": "Thai",
+    "city": "Ranchi",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 97,
+    "name": "Punjabi Kitchen 097",
+    "cuisine": "Punjabi",
+    "city": "Bengaluru",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 98,
+    "name": "Mughlai Kitchen 098",
+    "cuisine": "Mughlai",
+    "city": "Mumbai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 99,
+    "name": "Bengali Kitchen 099",
+    "cuisine": "Bengali",
+    "city": "Delhi",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 100,
+    "name": "Street Food Kitchen 100",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 101,
+    "name": "North Indian Kitchen 101",
+    "cuisine": "North Indian",
+    "city": "Hyderabad",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 102,
+    "name": "South Indian Kitchen 102",
+    "cuisine": "South Indian",
+    "city": "Kolkata",
+    "rating": 3.9,
+    "is_open": true
+  },
+  {
+    "id": 103,
+    "name": "Chinese Kitchen 103",
+    "cuisine": "Chinese",
+    "city": "Chennai",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 104,
+    "name": "Italian Kitchen 104",
+    "cuisine": "Italian",
+    "city": "Ranchi",
+    "rating": 4.4,
+    "is_open": true
+  },
+  {
+    "id": 105,
+    "name": "Mexican Kitchen 105",
+    "cuisine": "Mexican",
+    "city": "Bengaluru",
+    "rating": 3.6,
+    "is_open": false
+  },
+  {
+    "id": 106,
+    "name": "Thai Kitchen 106",
+    "cuisine": "Thai",
+    "city": "Mumbai",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 107,
+    "name": "Punjabi Kitchen 107",
+    "cuisine": "Punjabi",
+    "city": "Delhi",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 108,
+    "name": "Mughlai Kitchen 108",
+    "cuisine": "Mughlai",
+    "city": "Pune",
+    "rating": 3.6,
+    "is_open": true
+  },
+  {
+    "id": 109,
+    "name": "Bengali Kitchen 109",
+    "cuisine": "Bengali",
+    "city": "Hyderabad",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 110,
+    "name": "Street Food Kitchen 110",
+    "cuisine": "Street Food",
+    "city": "Kolkata",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 111,
+    "name": "North Indian Kitchen 111",
+    "cuisine": "North Indian",
+    "city": "Chennai",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 112,
+    "name": "South Indian Kitchen 112",
+    "cuisine": "South Indian",
+    "city": "Ranchi",
+    "rating": 4.9,
+    "is_open": true
+  },
+  {
+    "id": 113,
+    "name": "Chinese Kitchen 113",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 114,
+    "name": "Italian Kitchen 114",
+    "cuisine": "Italian",
+    "city": "Mumbai",
+    "rating": 4.1,
+    "is_open": true
+  },
+  {
+    "id": 115,
+    "name": "Mexican Kitchen 115",
+    "cuisine": "Mexican",
+    "city": "Delhi",
+    "rating": 4.6,
+    "is_open": true
+  },
+  {
+    "id": 116,
+    "name": "Thai Kitchen 116",
+    "cuisine": "Thai",
+    "city": "Pune",
+    "rating": 3.8,
+    "is_open": true
+  },
+  {
+    "id": 117,
+    "name": "Punjabi Kitchen 117",
+    "cuisine": "Punjabi",
+    "city": "Hyderabad",
+    "rating": 4.8,
+    "is_open": true
+  },
+  {
+    "id": 118,
+    "name": "Mughlai Kitchen 118",
+    "cuisine": "Mughlai",
+    "city": "Kolkata",
+    "rating": 4.2,
+    "is_open": false
+  },
+  {
+    "id": 119,
+    "name": "Bengali Kitchen 119",
+    "cuisine": "Bengali",
+    "city": "Chennai",
+    "rating": 4.5,
+    "is_open": true
+  },
+  {
+    "id": 120,
+    "name": "Street Food Kitchen 120",
+    "cuisine": "Street Food",
+    "city": "Ranchi",
+    "rating": 4.0,
+    "is_open": true
+  }
+]
